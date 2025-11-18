@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up - Mario Crypto Trading</title>
+    <link rel="stylesheet" href="register.css" />
+  </head>
+  <body>
+    <div class="register-container">
+      <form id="registerForm">
+        <h2>Create Your Account</h2>
+        <label for="name">Full Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your full name"
+          required
+        />
+
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="example@gmail.com"
+          required
+        />
+
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Create a password"
+          required
+        />
+
+        <label for="confirm-password">Confirm Password</label>
+        <input
+          type="password"
+          id="confirm-password"
+          name="confirm-password"
+          placeholder="Confirm your password"
+          required
+        />
+
+        <button type="submit">Sign Up</button>
+
+        <div class="login-link">
+          <p>Already have an account? <a href="../LOGIN.html">Login here</a></p>
+        </div>
+      </form>
+    </div>
+
+    <script>
+      // Handle registration
+      document
+        .getElementById("registerForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const name = document.getElementById("name").value;
+          const email = document.getElementById("email").value;
+          const password = document.getElementById("password").value;
+          const confirmPassword =
+            document.getElementById("confirm-password").value;
+
+          if (password !== confirmPassword) {
+            alert("Passwords do not match!");
+            return;
+          }
+
+          const users = JSON.parse(localStorage.getItem("users")) || {};
+          const existingUser = users[email];
+          if (existingUser) {
+            alert("Email already exists!");
+            return;
+          }
+
+          const newUser = {
+            name,
+            email,
+            password,
+            balance: 1000,
+            activities: [`Account created on ${new Date().toLocaleString()}`],
+          };
+          users[email] = newUser;
+          localStorage.setItem("users", JSON.stringify(users));
+          localStorage.setItem("currentUser", email);
+          alert("Account created successfully!");
+          window.location.href = "../dashboard.html";
+        });
+    </script>
+  </body>
+</html>

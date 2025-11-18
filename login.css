@@ -1,0 +1,85 @@
+/* Login Form Styles */
+body {
+  font-family: "Poppins", sans-serif;
+  /* background: linear-gradient(135deg, #fff 0%, #ff7b00 , #fff, #ff7b00 , #fff 100%); */
+  background-image: url(/mobile-trading-1-_1.png);
+  background-position: initial;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.login-container {
+  background: linear-gradient(grey , white );
+  opacity: 90%;
+  padding: 2rem;
+  border-radius: 100px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.login-container label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #555;
+  font-weight: 500;
+}
+
+.login-container input {
+  width: 100%;
+  padding:0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.login-container input:focus {
+  outline: none;
+  border-color: #fff;
+  box-shadow: 0 0 5px #555;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 0.75rem;
+  background: linear-gradient(135deg, #555 0%, #ff7b00 100%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-container button:hover {
+  background: linear-gradient(135deg, #555 0%, #555 100%);
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.register-link a {
+  color: grey;
+  text-decoration: none;
+}
+
+.register-link a:hover {
+  text-decoration: dashed;
+}

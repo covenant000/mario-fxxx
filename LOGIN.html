@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Mario Crypto Trading</title>
+    <link rel="stylesheet" href="login.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <form id="loginForm">
+        <h2>Login to Your Account</h2>
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="example@gmail.com"
+          required
+        />
+
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Enter your password"
+          required
+        />
+
+        <button type="submit">Login</button>
+
+        <div class="register-link">
+          <p>
+            Don’t have an account? <a href=".vscode/register.html">Sign Up</a>
+          </p>
+        </div>
+      </form>
+    </div>
+
+    <script>
+      // Check if user already logged in
+      const currentUser = JSON.parse(localStorage.getItem("currentUser"));
+      if (currentUser) {
+        window.location.href = "dashboard.html";
+      }
+
+      // Predefined users (for demo purposes)
+      const users = {
+        "user1@example.com": {
+          email: "user1@example.com",
+          password: "pass1",
+          name: "User One",
+          balance: 1000,
+          activities: [`Account created on ${new Date().toLocaleString()}`],
+        },
+        "user2@example.com": {
+          email: "user2@example.com",
+          password: "pass2",
+          name: "User Two",
+          balance: 1000,
+          activities: [`Account created on ${new Date().toLocaleString()}`],
+        },
+      };
+
+      if (!localStorage.getItem("users")) {
+        localStorage.setItem("users", JSON.stringify(users));
+      }
+
+      // Handle login
+      document
+        .getElementById("loginForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const email = document.getElementById("email").value;
+          const password = document.getElementById("password").value;
+          const storedUsers = JSON.parse(localStorage.getItem("users")) || {};
+          const user = storedUsers[email];
+
+          if (user && user.password === password) {
+            localStorage.setItem("currentUser", email);
+            alert("Login successful!");
+            window.location.href = "dashboard.html";
+          } else {
+            alert("Invalid email or password. Please try again.");
+          }
+        });
+    </script>
+  </body>
+</html>

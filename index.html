@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mario Crypto Trading - Trade Smarter, Earn Faster</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+  
+    <nav class="navbar">
+      <div class="logo">
+        <span class="logo-icon">M</span>
+        <span class="logo-text">Mario Crypto Trading</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="ourservice.html  ">Our Services</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#support">Support</a></li>
+        <li><a href="LOGIN.html">Login</a></li>
+        <li><a href=".vscode/register.html">Sign Up</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section with Background Video -->
+    <section class="hero" id="home">
+      <video autoplay muted loop playsinline class="bg-video">
+        <source src="8113_Chart_Graph_3840x2160.mp4" type="video/mp4" />
+      </video>
+
+      <div class="overlay">
+        <div class="wrap">
+
+          
+          
+          <div class="hero-content">
+            <div class="tag">
+          <span class="new">New</span>
+          <span>Now offering global crypto markets →</span>
+        </div>
+
+        <h1>Trade Smarter,<br /><span>Earn Faster.</span></h1>
+        
+        <div class="underline"></div>
+
+        <p>
+          Fast, secure, and trusted crypto exchange platform you can rely on.
+        </p><br><br>
+      <a href="#" onclick="openModal('signupModal')" class="download-btn">Get Started →</a>
+<br><br>
+        <div class="app-buttons">
+          <a href="#"
+            ><img
+              src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+              alt="Google Play"
+              /></a>
+              <a href="#"
+              ><img
+              src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+              alt="App Store"
+              /></a>
+              
+            </div>
+          </div>
+          <div class="imgg">
+            <img src="/top.png" alt="fuck you">
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <script>
+      const video = document.querySelector(".bg-video");
+      video.playbackRate = 0.5; // make background video slower
+    </script>
+
+      <section class="services" id="services">
+        <h2>Our Services</h2>
+        <p>Pay all your bills at once, without leaving your home with Billpoint’s comprehensive range of services.</p>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <div class="service-icon">💡</div>
+            <h3>Electricity Bills</h3>
+            <p>Never miss a due date or wait in long lines again! Pay your electricity bills with ease using the Billpoint app.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🏫</div>
+            <h3>Education Bills</h3>
+            <p>Managing education expenses can be challenging, but with Billpoint, paying for tuition and fees is easy and stress-free.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">📱</div>
+            <h3>Airtime Top-up</h3>
+            <p>Stay connected with your loved ones and top up your airtime with Billpoint. It’s quick, easy, and available 24/7.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🎯</div>
+            <h3>Betting</h3>
+            <p>Feeling lucky? Bet on your favorite sports games or events with Billpoint and enjoy the fun securely.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">📺</div>
+            <h3>Cable TV Subscription</h3>
+            <p>Get uninterrupted access to your favorite channels by subscribing to your preferred cable plan with ease.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🌐</div>
+            <h3>Data Bundle Top-up</h3>
+            <p>Stay connected to the internet wherever you are with Billpoint’s fast and simple data top-up options.</p>
+          </div>
+        </div>
+      </section>
+            <section id="about"> 
+        <h2 class="section-title">About Mario Exchange</h2>
+       <br> <br>
+          <div class="feature">
+            <img
+              src="/3.-A-trusted-global-broker-1-.png"
+              alt="Secure"
+            /> <br> <br>
+
+            <h3>Highly Secure</h3><br>
+            <p>We use advanced encryption to ensure your assets are 100% safe.</p> <br>
+          </div>
+        </div>
+      </section>
+      
+      <footer>
+        <div class="footer-links">
+          <a href="#home">Home</a> | <a href="#about">About</a> |
+          <a href="#markets">Markets</a> | <a href="#reviews">Reviews</a> |
+          <a href="#support">Support</a> | <a href="#" onclick="openModal('loginModal')">Login</a> |
+          <a href="#" onclick="openModal('signupModal')">Sign Up</a>
+          <a href="#" onclick="openModal('loginModal')">Login</a>
+
+        </div>
+
+
+        <p>
+          © 2025 Mario Crypto Trading. All Rights Reserved.<br />
+          Fast. Secure. Trusted Exchange Platform.
+        </p>
+      </footer>
+
+        <!-- Login & Signup Modals -->
+      <!-- <div id="loginModal" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('loginModal')">&times;</span>
+          <h2>Login</h2>
+          <input id="loginEmail" type="email" placeholder="Email" />
+          <input id="loginPassword" type="password" placeholder="Password" />
+          <button onclick="login()">Login</button>
+        </div>
+      </div>
+
+      <div id="signupModal" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('signupModal')">&times;</span>
+          <h2>Create an Account</h2>
+          <input id="signupName" type="text" placeholder="Full Name" />
+          <input id="signupEmail" type="email" placeholder="Email" />
+          <input id="signupPassword" type="password" placeholder="Password" />
+          <button onclick="signup()">Sign Up</button>
+        </div>
+      </div> -->
+    
+<script src="/INDEX.JS"></script>
+    </section>
+  </body>
+</html>
